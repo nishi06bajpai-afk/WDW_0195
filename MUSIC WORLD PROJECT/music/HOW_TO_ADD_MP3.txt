@@ -1,0 +1,25 @@
+HOW TO ADD YOUR 10 MP3 FILES TO MUSIC WORLD
+
+Copy your MP3 files directly into this `music/` folder using these exact filenames:
+
+Hindi Hits (hindi.html):
+  - apna_bana_le.mp3
+  - arz_kiya_hai.mp3
+  - bairan.mp3
+  - chashni_reprise.mp3
+  - dilruba_dilnasheen.mp3
+
+Telugu Songs (telugu.html):
+  - aeroplane_scene.mp3
+  - aeroplane_scene_telugu.mp3
+
+Rap Beats (rap.html):
+  - brown_rang.mp3
+
+English Pop (english.html):
+  - die_with_a_smile.mp3
+
+Remix (remix.html):
+  - balam_pichkari.mp3
+
+Note: All 14 original demo WAV instrumentals are already generated and ready to play inside this folder!
